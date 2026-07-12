@@ -1,0 +1,200 @@
+
+> nexora-wealthos@1.0.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.20.0.13:3000
+✓ Ready in 278ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+ GET /?_cb=1783255935879 200 in 2.6s (next.js: 2.4s, application-code: 181ms)
+ GET /?_cb=1783255988271 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET / 200 in 47ms (next.js: 1806µs, application-code: 45ms)
+ GET /?_cb=1783256028773 200 in 52ms (next.js: 2ms, application-code: 49ms)
+✓ Compiled in 282ms
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_font/geist-latin.woff2 from "3000-f13a4944-6f83-4b7a-91e8-c27d915290b9.orchids.cloud".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['3000-f13a4944-6f83-4b7a-91e8-c27d915290b9.orchids.cloud'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /?_cb=1783256028773 200 in 179ms (next.js: 85ms, application-code: 94ms)
+ GET /?_cb=1783256028773 200 in 120ms (next.js: 3ms, application-code: 117ms)
+ GET /?_cb=1783256028773 200 in 55ms (next.js: 4ms, application-code: 50ms)
+ GET /?_cb=1783256028773 200 in 90ms (next.js: 3ms, application-code: 88ms)
+ GET /?_cb=1783256028773 200 in 24ms (next.js: 3ms, application-code: 21ms)
+ GET /?_cb=1783256028773 200 in 51ms (next.js: 4ms, application-code: 47ms)
+[browser] Image with src "/nexora-logo.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+ GET /?_cb=1783256191949 200 in 142ms (next.js: 2ms, application-code: 139ms)
+[browser] Image with src "/nexora-logo.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+✓ Compiled in 100ms
+ GET /?_cb=1783256191949 200 in 237ms (next.js: 138ms, application-code: 100ms)
+ GET /?_cb=1783256191949 200 in 71ms (next.js: 2ms, application-code: 69ms)
+ GET /?_cb=1783256191949 200 in 27ms (next.js: 1625µs, application-code: 25ms)
+ GET /?_cb=1783256191949 200 in 58ms (next.js: 2ms, application-code: 56ms)
+ GET /?_cb=1783256581596 200 in 167ms (next.js: 1589µs, application-code: 166ms)
+[browser] Image with src "/nexora-logo.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes (https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/scripts/orchids-browser-logs.js:150:38)
+✓ Compiled in 2.6s
+ GET /?_cb=1783256581596 200 in 202ms (next.js: 105ms, application-code: 97ms)
+ GET /?_cb=1783256581596 200 in 27ms (next.js: 1668µs, application-code: 25ms)
+ GET /?_cb=1783256581596 200 in 68ms (next.js: 3ms, application-code: 65ms)
+ GET /?_cb=1783256581596 200 in 30ms (next.js: 1444µs, application-code: 29ms)
+ GET /?_cb=1783256581596 200 in 102ms (next.js: 2ms, application-code: 100ms)
+ GET /?_cb=1783256810660 200 in 221ms (next.js: 1394µs, application-code: 220ms)
+  Reload env: .env.local
+✓ Compiled in 260ms
+⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/client/image-component.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /?_cb=1783256810660 200 in 746ms (next.js: 119ms, application-code: 628ms)
+ GET /?_cb=1783256810660 200 in 440ms (next.js: 2ms, application-code: 438ms)
+ GET /?_cb=1783256810660 200 in 489ms (next.js: 312ms, application-code: 176ms)
+ GET /?_cb=1783256810660 200 in 29ms (next.js: 1482µs, application-code: 28ms)
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_original-stack-frames from "3000-f13a4944-6f83-4b7a-91e8-c27d915290b9.orchids.cloud".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['3000-f13a4944-6f83-4b7a-91e8-c27d915290b9.orchids.cloud'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[browser] Uncaught Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/?_cb=1783..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <Home>
+              <main className="min-h-scre...">
+                <header>
+                <section>
+                <section>
+                <section className="mx-auto ma...">
+                  <AvatarExperiencePanel>
+                    <div className="grid gap-6...">
+                      <Card>
+                      <Card className="luxury-car...">
+                        <div className="rounded-[2...">
+                          <div>
+                          <div>
+                          <div className="mt-6 flex ...">
+                            <label>
+                            <textarea>
+                            <div className="flex flex-...">
+                              <Button>
+                              <Button variant="secondary" onClick={function useVoiceAdvisory.useCallback[startListening]} ...>
+                                <button
+                                  className="inline-flex items-center justify-center rounded-full border text-sm font-..."
+                                  onClick={function useVoiceAdvisory.useCallback[startListening]}
++                                 disabled={false}
+-                                 disabled=""
+                                >
+                                  <Mic>
++                                 Start Voice
+-                                 Voice Unavailable
+                          ...
+                ...
+          ...
+        ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at button (<anonymous>)
+    at Button (src/components/ui/button.tsx:28:10)
+    at AvatarExperiencePanel (src/features/avatar/components/avatar-experience-panel.tsx:100:13)
+    at Home (src/app/page.tsx:102:9)
+  26 |
+  27 | export function Button({ className, variant, ...props }: ButtonProps) {
+> 28 |   return <button className={cn(buttonVariants({ variant }), className)} {...props} />;
+     |          ^
+  29 | }
+  30 |
+[browser] Image with src "/nexora-logo.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+ GET /?_cb=1783257106335 200 in 48ms (next.js: 2ms, application-code: 46ms)
+[browser] Uncaught Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/?_cb=1783..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <Home>
+              <main className="min-h-scre...">
+                <header>
+                <section>
+                <section>
+                <section className="mx-auto ma...">
+                  <AvatarExperiencePanel>
+                    <div className="grid gap-6...">
+                      <Card>
+                      <Card className="luxury-car...">
+                        <div className="rounded-[2...">
+                          <div>
+                          <div>
+                          <div className="mt-6 flex ...">
+                            <label>
+                            <textarea>
+                            <div className="flex flex-...">
+                              <Button>
+                              <Button variant="secondary" onClick={function useVoiceAdvisory.useCallback[startListening]} ...>
+                                <button
+                                  className="inline-flex items-center justify-center rounded-full border text-sm font-..."
+                                  onClick={function useVoiceAdvisory.useCallback[startListening]}
++                                 disabled={false}
+-                                 disabled=""
+                                >
+                                  <Mic>
++                                 Start Voice
+-                                 Voice Unavailable
+                          ...
+                ...
+          ...
+        ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at button (<anonymous>)
+    at Button (src/components/ui/button.tsx:28:10)
+    at AvatarExperiencePanel (src/features/avatar/components/avatar-experience-panel.tsx:100:13)
+    at Home (src/app/page.tsx:102:9)
+  26 |
+  27 | export function Button({ className, variant, ...props }: ButtonProps) {
+> 28 |   return <button className={cn(buttonVariants({ variant }), className)} {...props} />;
+     |          ^
+  29 | }
+  30 |
+[browser] Image with src "/nexora-logo.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+ POST /api/advisory 200 in 6.3s (next.js: 1109ms, application-code: 5.2s)
+ POST /api/advisory 200 in 6.9s (next.js: 3ms, application-code: 6.9s)
