@@ -26,20 +26,27 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Text prompt is required.' }, { status: 400 });
     }
 
-    // Determine premium Neural voice based on language code
+    // Determine premium voice and engine based on language code
     let voiceId = 'Joanna'; // default US English
     let languageCode = 'en-US';
+    let engine: 'neural' | 'standard' = 'neural';
 
     if (lang.startsWith('hi')) {
-      voiceId = 'Kajal'; // Premium Hindi Neural voice
+      voiceId = 'Aditi'; // Neural Hindi
       languageCode = 'hi-IN';
-    } else if (lang.startsWith('en-IN') || lang.startsWith('en')) {
-      voiceId = 'Kajal'; // Premium Indian English/Hindi voice
+      engine = 'neural';
+    } else if (lang.startsWith('en-IN')) {
+      voiceId = 'Aditi'; // Neural Indian English
       languageCode = 'en-IN';
+      engine = 'neural';
+    } else if (lang.startsWith('en')) {
+      voiceId = 'Joanna'; // Neural US English
+      languageCode = 'en-US';
+      engine = 'neural';
     }
 
     const command = new SynthesizeSpeechCommand({
-      Engine: 'neural',
+      Engine: engine,
       OutputFormat: 'mp3',
       Text: text,
       VoiceId: voiceId as any,
@@ -69,7 +76,8 @@ export async function POST(request: NextRequest) {
       },
     });
   } catch (error) {
-    console.error('[TTS API Route] error:', (error as Error).message);
-    return NextResponse.json({ error: 'Failed to synthesize speech.' }, { status: 500 });
+    const errMsg = (error as Error).message;
+    console.error('[TTS API Route] error:', errMsg);
+    return NextResponse.json({ error: errMsg }, { status: 500 });
   }
 }
