@@ -76,14 +76,14 @@ export class SpeechPlanner {
           setTimeout(() => this.processQueue(), voiceProfile.pauseDelayMs);
         },
         onError: (err) => {
-          console.error('[SpeechPlanner] TTS execution error:', err);
+          console.warn('[SpeechPlanner] TTS execution warning (Browser speech synthesis blocked by autoplay policy or pending user interaction):', err);
           this.isPlaying = false;
           this.currentSegmentId = null;
           this.processQueue();
         },
       });
     } catch (err) {
-      console.error('[SpeechPlanner] unexpected error:', err);
+      console.warn('[SpeechPlanner] unexpected speaking warning:', err);
       this.isPlaying = false;
       this.currentSegmentId = null;
       this.processQueue();
